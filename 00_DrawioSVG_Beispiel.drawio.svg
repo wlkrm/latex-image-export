@@ -1,0 +1,130 @@
+<svg host="65bd71144e" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="442px" height="292px" viewBox="-0.5 -0.5 442 292" content="&lt;mxfile scale=&quot;1&quot; border=&quot;0&quot; disableSvgWarning=&quot;true&quot;&gt;&lt;diagram name=&quot;Seite-1&quot; id=&quot;M5ecTl8DkUiHfs1SViD_&quot;&gt;7VhLc9s2EP41PNbDhx700ZJsJ4e0HiudJkeIXJOYgAQLgRbVX98FAfAFK2Y87qSHHCwDy10sdr9vuQC9aFs094JU+SeeAvNCP228aOeF4Wpxjb9KcNaCKF5pQSZoqkVBL9jTf8AIfSOtaQrHkaLknElajYUJL0tI5EhGhOCnsdoTZ2OvFcnAEewTwlzpXzSVuZYuYr+XfwCa5cZz5JsHBbG6RnDMScpPA1F060VbwbnUo6LZAlOps2nRdncXnnb7ElDKOQbR0mzkmbDaBLejRynooZaQ4oObqmI0IZLyEmc7OCaCVnrWBiDPNimC12UKamHfizannErYVyRRT0/IApTlsmA4C3CILvi3Lnn+1RJlT7yUd6SgTLHiMy0Q4dD/HU74+8gLUhoVQ4dAeXmijG0546LdQnQb3wV32275wZNVEsPhCZ8QRjNcaSc0PHpFE8QL6TOiZxASmoHIpPMeeAFSnFGlsVhrC8NsC/RpQBPL4nxAkWCxNvQ01My6lXv4cGAQvICmrasBmvskh7RmtMxQbgvxtpFQHn+BOBPEYB3NQ3HhvweIsVuSUDF+LlRAv0B8ayXOLcXle4AYuSAG3jb0bnwFFYhninAglue9HmMovrfeeCE2wqhNaNipdwOZCyBpa/a5HbpWkWs1GZwSkC1o/sBs8apZxYUiH1FBllUtrWdsvBVN2ghXf9eqb21aSdDPVeM7ZqjySeoN7wael3M9H/CP1/IdXa9e8DhSWM+AIHQgiOdCEI4guP5pEAQXPaoS/K+yHwRTZ/h46r7XdsrB0ZhSXx3+zBkwGNbM1eE3NMvUBjsQr0gX1imRuj7Mjh0/C1c0JXGGb+AKZ/fqf6DfJaG/ffjzEVTt29OUt9xMinnEquUoXVO29vEcVYvHLT88fvxjaDGlbx/tJYt4OJkSsndYCcrROr4evq6m3Om9GfW1y67eekoGnbkrRSRi0OiVp1wwyhWgo9R5t4XRGMlJs8RuYrtP1/K2vBYUhGl6brNj5ABsQ5JvWdtqbXcreQkt7d/eu4bNyZ4mhs0pvH6XI0bodCcnL1CmN+qq1Mc1ODT8ULYwDeL8xVi2k6/maNJOds1odjazi1mURGRgb1a2z0I6urF9N7HLF/JqZQIYVufz+J73Uq6NhwdO20OZVTliLhIw0uHFyyo29l4wPp3EE1h1kM46LbJdVDPBjn4+2MErYEND5ZfBuLPBcW+iJq/SQyMwocf/kjP2a8jksjG9RMyl1HLxykJv5hRO+08SWr3/rBPd/gs=&lt;/diagram&gt;&lt;/mxfile&gt;">
+    <defs/>
+    <g>
+        <rect x="30" y="20" width="410" height="147" fill="#e8f1fc" stroke="#6c8ebf" stroke-width="0.5" pointer-events="all"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-end; width: 408px; height: 1px; padding-top: 94px; margin-left: 30px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: right;">
+                            <div style="display: inline-block; font-size: 10px; font-family: &quot;Times New Roman&quot;; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; font-weight: bold; white-space: normal; overflow-wrap: normal;">
+                                Distributed Application Description
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="438" y="97" fill="rgb(0, 0, 0)" font-family="Times New Roman" font-size="10px" text-anchor="end" font-weight="bold">
+                    Distributed Application Description
+                </text>
+            </switch>
+        </g>
+        <rect x="30" y="173" width="410" height="40" fill="#e8f1fc" stroke="#6c8ebf" stroke-width="0.5" pointer-events="all"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-end; width: 408px; height: 1px; padding-top: 193px; margin-left: 30px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: right;">
+                            <div style="display: inline-block; font-size: 10px; font-family: &quot;Times New Roman&quot;; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; font-weight: bold; white-space: normal; overflow-wrap: normal;">
+                                Scheduling Model Extension
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="438" y="196" fill="rgb(0, 0, 0)" font-family="Times New Roman" font-size="10px" text-anchor="end" font-weight="bold">
+                    Scheduling Model Extension
+                </text>
+            </switch>
+        </g>
+        <rect x="30" y="220" width="410" height="50" fill="#e8f1fc" stroke="#6c8ebf" stroke-width="0.5" pointer-events="all"/>
+        <g transform="translate(-0.5 -0.5)">
+            <switch>
+                <foreignObject pointer-events="none" width="100%" height="100%" requiredFeatures="http://www.w3.org/TR/SVG11/feature#Extensibility" style="overflow: visible; text-align: left;">
+                    <div xmlns="http://www.w3.org/1999/xhtml" style="display: flex; align-items: unsafe center; justify-content: unsafe flex-end; width: 408px; height: 1px; padding-top: 245px; margin-left: 30px;">
+                        <div data-drawio-colors="color: rgb(0, 0, 0); " style="box-sizing: border-box; font-size: 0px; text-align: right;">
+                            <div style="display: inline-block; font-size: 10px; font-family: &quot;Times New Roman&quot;; color: rgb(0, 0, 0); line-height: 1.2; pointer-events: all; font-weight: bold; white-space: normal; overflow-wrap: normal;">
+                                Deployment Model Extension
+                            </div>
+                        </div>
+                    </div>
+                </foreignObject>
+                <text x="438" y="248" fill="rgb(0, 0, 0)" font-family="Times New Roman" font-size="10px" text-anchor="end" font-weight="bold">
+                    Deployment Model Extension
+                </text>
+            </switch>
+        </g>
+        <rect x="0" y="0" width="440" height="290" fill="none" stroke="none" pointer-events="all"/>
+        <g fill="rgb(0, 0, 0)" font-family="Courier New" font-size="10px">
+            <text x="1.5" y="15.5">
+                1  service MyService1 {
+            </text>
+            <text x="1.5" y="27.5">
+                2    thread MyThread1 {
+            </text>
+            <text x="1.5" y="39.5">
+                3       wcet=100
+            </text>
+            <text x="1.5" y="51.5">
+                4       port a input { topic="topic1" msg=Mt1 }
+            </text>
+            <text x="1.5" y="63.5">
+                5       port b output { topic="topic1" msg=Mt1 }
+            </text>
+            <text x="1.5" y="75.5">
+                6    }
+            </text>
+            <text x="1.5" y="87.5">
+                7    thread MyThread2 {
+            </text>
+            <text x="1.5" y="99.5">
+                8       wcet=200
+            </text>
+            <text x="1.5" y="111.5">
+                9       port a input { topic="topic1" msg=Mt1 }
+            </text>
+            <text x="1.5" y="123.5">
+                10      port b output { topic="topic1" msg=Mt1 }
+            </text>
+            <text x="1.5" y="135.5">
+                11   }
+            </text>
+            <text x="1.5" y="147.5">
+                12
+            </text>
+            <text x="1.5" y="159.5">
+                13   conn conn1 MyThread1.b-&gt;MyThread2.a { wctt=10 }
+            </text>
+            <text x="1.5" y="171.5">
+                14
+            </text>
+            <text x="1.5" y="183.5">
+                15   group Group1 as CPUReservation [ MyThread1 MyThread2 ]
+            </text>
+            <text x="1.5" y="195.5">
+                16   MyThread1.sched=PRIO
+            </text>
+            <text x="1.5" y="207.5">
+                17   MyThread2.sched=PRIO
+            </text>
+            <text x="1.5" y="219.5">
+                18
+            </text>
+            <text x="1.5" y="231.5">
+                19   MyThread1.prio=89
+            </text>
+            <text x="1.5" y="243.5">
+                20   MyThread2.prio=70
+            </text>
+            <text x="1.5" y="255.5">
+                21   Group1.quota=10
+            </text>
+            <text x="1.5" y="267.5">
+                22   Group1.period=100
+            </text>
+            <text x="1.5" y="279.5">
+                23 }
+            </text>
+        </g>
+        <path d="M 0 0 L 440 0" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+        <path d="M 0 290 L 440 290" fill="none" stroke="rgb(0, 0, 0)" stroke-miterlimit="10" pointer-events="stroke"/>
+    </g>
+</svg>

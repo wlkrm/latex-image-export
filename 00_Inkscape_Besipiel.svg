@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Generiert durch Microsoft Visio, SVG Export Funktionsprinzip_Inter_VM_Kommunikation.svg Page-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="16.0354in" height="11.6929in"
+		viewBox="0 0 1154.55 841.89" xml:space="preserve" color-interpolation-filters="sRGB" class="st12">
+	<v:documentProperties v:langID="1031" v:metric="true" v:viewMarkup="false">
+		<v:userDefs>
+			<v:ud v:nameU="msvNoAutoConnect" v:val="VT0(1):26"/>
+		</v:userDefs>
+	</v:documentProperties>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#ffffff;stroke:#90a7a2;stroke-linecap:butt;stroke-width:0.5}
+		.st2 {fill:#000000;font-family:LM Roman 10;font-size:0.916672em}
+		.st3 {fill:#e4edeb;stroke:#90a7a2;stroke-linecap:butt;stroke-width:0.5}
+		.st4 {font-size:1em}
+		.st5 {marker-end:url(#mrkr5-50);marker-start:url(#mrkr5-48);stroke:#99b1ac;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.5}
+		.st6 {fill:#99b1ac;fill-opacity:1;stroke:#99b1ac;stroke-opacity:1;stroke-width:0.11210762331839}
+		.st7 {fill:#ffffff;stroke:none;stroke-linecap:butt;stroke-width:7.2}
+		.st8 {fill:#5c6b67;font-family:LM Roman 10;font-size:0.916672em}
+		.st9 {marker-end:url(#mrkr5-50);stroke:#99b1ac;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.5}
+		.st10 {fill:#ffffff;stroke:none;stroke-linecap:butt}
+		.st11 {marker-end:url(#mrkr5-50);stroke:#99b1ac;stroke-dasharray:0.5,1;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.5}
+		.st12 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend5">
+			<path d="M 2 1 L 0 0 L 1.98117 -0.993387 C 1.67173 -0.364515 1.67301 0.372641 1.98465 1.00043 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr5-48" class="st6" v:arrowType="5" v:arrowSize="4" v:setback="14.89" refX="14.89" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend5" transform="scale(8.92) "/>
+		</marker>
+		<marker id="mrkr5-50" class="st6" v:arrowType="5" v:arrowSize="4" v:setback="15.61" refX="-15.61" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend5" transform="scale(-8.92,-8.92) "/>
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<v:userDefs>
+			<v:ud v:nameU="msvThemeOrder" v:val="VT0(0):26"/>
+		</v:userDefs>
+		<title>Zeichenblatt-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<v:layer v:name="Verbinder" v:index="0"/>
+		<g id="shape1094-1" v:mID="1094" v:groupContext="shape" transform="translate(124.724,-697.323)">
+			<title>Rectangle.1094</title>
+			<desc>Sender</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0"/>
+			<v:textRect cx="42.5197" cy="799.37" width="85.04" height="85.0394"/>
+			<rect x="0" y="756.85" width="85.0394" height="85.0394" class="st1"/>
+			<text x="26.31" y="770.75" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Sender</text>		</g>
+		<g id="shape1121-4" v:mID="1121" v:groupContext="shape" transform="translate(130.394,-702.992)">
+			<title>Rectangle.1121</title>
+			<desc>Inter-VM- Kommuni-kations-mechansimus</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0"/>
+			<v:textRect cx="36.8504" cy="812.368" width="73.71" height="59.0431"/>
+			<rect x="0" y="782.847" width="73.7008" height="59.0431" class="st3"/>
+			<text x="12.24" y="796.75" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Inter-VM-<v:newlineChar/><tspan
+						x="11.18" dy="1.2em" class="st4">Kommuni</tspan>-<tspan x="17.72" dy="1.2em" class="st4">kations</tspan>-<tspan
+						x="5.02" dy="1.2em" class="st4">mechansimus</tspan></text>		</g>
+		<g id="shape1149-10" v:mID="1149" v:groupContext="shape" transform="translate(243.78,-663.307)">
+			<title>Rectangle.1089</title>
+			<desc>Shared-Memory</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0"/>
+			<v:textRect cx="48.189" cy="805.039" width="96.38" height="73.7008"/>
+			<rect x="0" y="768.189" width="96.378" height="73.7008" class="st1"/>
+			<text x="9.96" y="782.09" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Shared-Memory</text>		</g>
+		<g id="shape1150-13" v:mID="1150" v:groupContext="shape" transform="translate(374.173,-697.323)">
+			<title>Rectangle.1150</title>
+			<desc>Empfänger</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0"/>
+			<v:textRect cx="42.5197" cy="799.37" width="85.04" height="85.0394"/>
+			<rect x="0" y="756.85" width="85.0394" height="85.0394" class="st1"/>
+			<text x="16.3" y="770.75" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Empfänger</text>		</g>
+		<g id="shape1151-16" v:mID="1151" v:groupContext="shape" transform="translate(379.843,-702.992)">
+			<title>Rectangle.1151</title>
+			<desc>Inter-VM- Kommuni-kations-mechansimus</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197" v:verticalAlign="0"/>
+			<v:textRect cx="36.8504" cy="812.368" width="73.71" height="59.0431"/>
+			<rect x="0" y="782.847" width="73.7008" height="59.0431" class="st3"/>
+			<text x="12.24" y="796.75" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Inter-VM-<v:newlineChar/><tspan
+						x="11.18" dy="1.2em" class="st4">Kommuni</tspan>-<tspan x="17.72" dy="1.2em" class="st4">kations</tspan>-<tspan
+						x="5.02" dy="1.2em" class="st4">mechansimus</tspan></text>		</g>
+		<g id="shape1153-22" v:mID="1153" v:groupContext="shape" transform="translate(249.449,-668.976)">
+			<title>Rectangle.1153</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="819.213" width="17.0079" height="22.6772" class="st3"/>
+		</g>
+		<g id="shape1154-24" v:mID="1154" v:groupContext="shape" transform="translate(266.457,-668.976)">
+			<title>Rectangle.1154</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="819.213" width="17.0079" height="22.6772" class="st1"/>
+		</g>
+		<g id="shape1155-26" v:mID="1155" v:groupContext="shape" transform="translate(283.465,-668.976)">
+			<title>Rectangle.1155</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="819.213" width="17.0079" height="22.6772" class="st1"/>
+		</g>
+		<g id="shape1156-28" v:mID="1156" v:groupContext="shape" transform="translate(300.472,-668.976)">
+			<title>Rectangle.1156</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="819.213" width="17.0079" height="22.6772" class="st3"/>
+		</g>
+		<g id="shape1157-30" v:mID="1157" v:groupContext="shape" transform="translate(317.48,-668.976)">
+			<title>Rectangle.1157</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="819.213" width="17.0079" height="22.6772" class="st3"/>
+		</g>
+		<g id="shape1158-32" v:mID="1158" v:groupContext="shape" transform="translate(249.449,-691.654)">
+			<title>Rectangle.1158</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="819.213" width="17.0079" height="22.6772" class="st1"/>
+		</g>
+		<g id="shape1159-34" v:mID="1159" v:groupContext="shape" transform="translate(266.457,-691.654)">
+			<title>Rectangle.1159</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="819.213" width="17.0079" height="22.6772" class="st3"/>
+		</g>
+		<g id="shape1160-36" v:mID="1160" v:groupContext="shape" transform="translate(283.465,-691.654)">
+			<title>Rectangle.1160</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="819.213" width="17.0079" height="22.6772" class="st3"/>
+		</g>
+		<g id="shape1161-38" v:mID="1161" v:groupContext="shape" transform="translate(300.472,-691.654)">
+			<title>Rectangle.1161</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="819.213" width="17.0079" height="22.6772" class="st3"/>
+		</g>
+		<g id="shape1162-40" v:mID="1162" v:groupContext="shape" transform="translate(317.48,-691.654)">
+			<title>Rectangle.1162</title>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<rect x="0" y="819.213" width="17.0079" height="22.6772" class="st1"/>
+		</g>
+		<g id="shape1163-42" v:mID="1163" v:groupContext="shape" v:layerMember="0" transform="translate(204.094,-746.929)">
+			<title>Dynamischer Verbinder.1163</title>
+			<desc>Benachrichtigung</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="87.874" cy="834.803" width="95.9" height="21.2037"/>
+			<path d="M7.44 834.8 L7.8 834.8 L167.94 834.8" class="st5"/>
+			<rect v:rectContext="textBkgnd" x="45.7604" y="828.203" width="84.2275" height="13.2001" class="st7"/>
+			<text x="45.76" y="838.1" class="st8" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Benachrichtigung</text>		</g>
+		<g id="shape1164-53" v:mID="1164" v:groupContext="shape" v:layerMember="0" transform="translate(204.094,-714.331)">
+			<title>Dynamischer Verbinder.1164</title>
+			<desc>r/w</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="22.6772" cy="858.898" width="55" height="21.2037"/>
+			<path d="M0 841.89 L39.11 871.22" class="st9"/>
+			<rect v:rectContext="textBkgnd" x="13.8001" y="852.298" width="17.7542" height="13.2001" class="st7"/>
+			<text x="13.8" y="862.2" class="st8" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>r/w</text>		</g>
+		<g id="shape1165-60" v:mID="1165" v:groupContext="shape" v:layerMember="0" transform="translate(379.843,-714.331)">
+			<title>Dynamischer Verbinder.1165</title>
+			<desc>r/w</desc>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="-22.6772" cy="858.898" width="55" height="21.2037"/>
+			<path d="M0 841.89 L-39.11 871.22" class="st9"/>
+			<rect v:rectContext="textBkgnd" x="-31.5542" y="852.298" width="17.7542" height="13.2001" class="st10"/>
+			<text x="-31.55" y="862.2" class="st8" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>r/w</text>		</g>
+		<g id="shape1166-67" v:mID="1166" v:groupContext="shape" transform="translate(124.724,-634.961)">
+			<title>Rectangle.1166</title>
+			<desc>Hypervisor Typ-I</desc>
+			<v:userDefs>
+				<v:ud v:nameU="visVersion" v:val="VT0(15):26"/>
+			</v:userDefs>
+			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
+			<v:textRect cx="167.244" cy="831.89" width="334.49" height="20"/>
+			<rect x="0" y="821.89" width="334.488" height="20" class="st3"/>
+			<text x="125.47" y="835.19" class="st2" v:langID="1031"><v:paragraph v:horizAlign="1"/><v:tabList/>Hypervisor Typ-I</text>		</g>
+		<g id="shape1167-70" v:mID="1167" v:groupContext="shape" v:layerMember="0" transform="translate(160.157,-654.961)">
+			<title>Dynamischer Verbinder.1167</title>
+			<path d="M7.09 841.89 L7.09 801.66" class="st11"/>
+		</g>
+		<g id="shape1168-75" v:mID="1168" v:groupContext="shape" v:layerMember="0" transform="translate(423.78,-654.961)">
+			<title>Dynamischer Verbinder.1168</title>
+			<path d="M-7.09 841.89 L-7.09 801.66" class="st11"/>
+		</g>
+	</g>
+</svg>
